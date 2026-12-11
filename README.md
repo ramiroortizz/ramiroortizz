@@ -43,12 +43,12 @@ The interesting part isn't the persistence — it's the invariants:
 - **Flutter / Dart** client — login, balance, catalogue, redemption, history,
   coupons, Material 3
 
-### [compilador](https://github.com/ramiroortizz/compilador) · Java · Bison · x86 assembly
+### [compilador](https://github.com/ramiroortizz/compilador) · Java · Yacc · x86 assembly
 
 A compiler for a small statically typed language, written for the Compilers and
 Interpreters course: source in, x86 assembly out.
 
-- **Bison grammar** (`Gramitica.y`) drives the parse, with every semantic rule
+- **Yacc grammar** (`Gramitica.y`) drives the parse, with every semantic rule
   implemented as its own Java class under `accionesSemanticas/`
 - Symbol table, type checking and code generation split across `compilador/` and
   `utilidades/`
@@ -81,7 +81,7 @@ observing today, tomorrow, or over the next seven days.
 
 **Backend:** C# · .NET / ASP.NET Core · EF Core · SQL Server · Go · Python
 **Mobile:** Flutter · Dart
-**Compilers:** Java · Bison / Yacc · LLVM IR · x86 assembly
+**Compilers:** Java · Yacc · LLVM IR · x86 assembly
 **Data & tooling:** SQL · Docker · Git
 **Working knowledge:** JavaScript · HTML/CSS · SQLite
 **Going deeper into:** idempotency and concurrency · compiler internals ·
