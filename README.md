@@ -1,10 +1,24 @@
+<div align="center">
+
 # Ramiro Ortiz
 
-Backend-leaning developer. I care about where the actual problem lives — the
-domain logic — more than about which framework is fashionable this month.
+**Backend developer** · .NET / C# · Go · Flutter
 
-Most recently: a full-stack loyalty platform in **.NET 10 + Flutter**, where the
-real work was the business rules, idempotency and concurrency, not the CRUD.
+<p>
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white">
+</p>
+
+</div>
+
+`EN` — Backend-leaning developer. What interests me in software is where the domain logic lives: invariants, edge cases, failure modes. Not which framework is fashionable this month.
+
+`ES` — Desarrollador backend. Lo que me interesa del software es dónde vive la lógica de dominio: invariantes, casos borde, modos de falla. No qué framework está de moda este mes.
 
 ---
 
@@ -29,6 +43,26 @@ The interesting part isn't the persistence — it's the invariants:
 - **Flutter / Dart** client — login, balance, catalogue, redemption, history,
   coupons, Material 3
 
+### [compilador](https://github.com/ramiroortizz/compilador) · Java · Bison · x86 assembly
+
+A compiler for a small statically typed language, written for the Compilers and
+Interpreters course: source in, x86 assembly out.
+
+- **Bison grammar** (`Gramitica.y`) drives the parse, with every semantic rule
+  implemented as its own Java class under `accionesSemanticas/`
+- Symbol table, type checking and code generation split across `compilador/` and
+  `utilidades/`
+- Covers simple and multiple assignment, `PRINT`, `TRUNC`, `RETURN`, `IF`, `FOR`,
+  functions and lambdas
+- **Semantic diagnostics**, which is where the real work was: division by zero,
+  precision loss when narrowing a float to an int, and recursion depth on function
+  invocation
+- Emits an actual `.asm` file — the generated output is checked in as `salida.asm`
+
+Earlier I also wrote **CheCompiler** (Python, SLY + `llvmlite`): a compiler for a
+Spanish-keyword language that lowers all the way to LLVM IR, with a semantic
+checker of its own.
+
 ### [COSMOS](https://github.com/ramiroortizz/cosmos) · Go · SQLite · vanilla JS
 
 An astronomy web app that answers one question: *what is worth looking at in the
@@ -43,28 +77,15 @@ observing today, tomorrow, or over the next seven days.
 - Frontend in plain HTML/CSS/JS — no framework standing between the data and the
   screen
 
-## Other work
-
-**[CheCompiler](https://github.com/gricciuto/CheCompiler)** · Python · university
-final project, team
-
-A full compiler for *Che*, an educational language with Spanish keywords. The
-pipeline is hand-written: SLY lexer → SLY parser → typed AST → LLVM IR via
-`llvmlite`, with a semantic checker that catches undeclared variables, type
-mismatches, non-boolean conditions and division by zero. It emits real,
-executable LLVM IR.
-
-**[PracticoEspecialGrupo14](https://github.com/RamiroOrtiz02/PracticoEspecialGrupo14)**
-· earlier coursework, kept on my previous account
-
 ## Stack
 
 **Backend:** C# · .NET / ASP.NET Core · EF Core · SQL Server · Go · Python
 **Mobile:** Flutter · Dart
+**Compilers:** Java · Bison / Yacc · LLVM IR · x86 assembly
 **Data & tooling:** SQL · Docker · Git
-**Working knowledge:** JavaScript · HTML/CSS · SQLite · LLVM IR
-**Going deeper into:** idempotency and concurrency · orbital mechanics ·
-compiler internals
+**Working knowledge:** JavaScript · HTML/CSS · SQLite
+**Going deeper into:** idempotency and concurrency · compiler internals ·
+orbital mechanics
 
 ## Contact
 
